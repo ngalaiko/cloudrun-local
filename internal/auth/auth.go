@@ -72,7 +72,7 @@ func getGcloudConfigDir() (string, error) {
 
 // applicationDefaultCredentials reads the local application default credentials
 func applicationDefaultCredentials() (string, error) {
-	// Check GOOGLE_APPLICATION_CREDENTIALS first, matching the behavior of google.FindDefaultCredentials
+	// Check GOOGLE_APPLICATION_CREDENTIALS first, as google.FindDefaultCredentials does.
 	path := os.Getenv("GOOGLE_APPLICATION_CREDENTIALS")
 
 	if path == "" {
